@@ -8,18 +8,18 @@
     "elev_geoid": -1936.366943,
     "dist_total_m": 45245.71,
     "RMC": "93_0",
-    "fetchedAt": "2026-11-22T14:11:08.768Z"
+    "fetchedAt": "2026-11-23T17:32:55.145Z"
   },
   "curiosity": {
     "id": "curiosity",
     "name": "Curiosity",
-    "currentSol": 5073,
-    "lat": -4.82602331,
-    "lon": 137.388886,
-    "elev_geoid": -3472.085,
-    "dist_total_m": 38638.02,
-    "RMC": "125_2490",
-    "fetchedAt": "2026-11-22T14:11:08.768Z"
+    "currentSol": 5082,
+    "lat": -4.82644956,
+    "lon": 137.3885459,
+    "elev_geoid": -3468.79,
+    "dist_total_m": 38670.89,
+    "RMC": "127_0",
+    "fetchedAt": "2026-11-23T17:32:55.145Z"
   },
-  "lastUpdated": "2026-11-22T14:11:08.768Z"
+  "lastUpdated": "2026-11-23T17:32:55.145Z"
 }
