@@ -2,24 +2,24 @@
   "perseverance": {
     "id": "perseverance",
     "name": "Perseverance",
-    "currentSol": 2060,
-    "lat": 18.43555187,
-    "lon": 77.23274745,
+    "currentSol": 2063,
+    "lat": 18.43555123,
+    "lon": 77.23274829,
     "elev_geoid": -1938.332397,
-    "dist_total_m": 45278.684,
-    "RMC": "93_226",
-    "fetchedAt": "2026-12-08T17:46:11.282Z"
+    "dist_total_m": 45278.857,
+    "RMC": "93_254",
+    "fetchedAt": "2026-12-09T20:05:35.504Z"
   },
   "curiosity": {
     "id": "curiosity",
     "name": "Curiosity",
-    "currentSol": 5093,
-    "lat": -4.82760832,
-    "lon": 137.3884123,
-    "elev_geoid": -3455.648,
-    "dist_total_m": 38745.71,
-    "RMC": "127_468",
-    "fetchedAt": "2026-12-08T17:46:11.282Z"
+    "currentSol": 5096,
+    "lat": -4.82793202,
+    "lon": 137.3887251,
+    "elev_geoid": -3451.522,
+    "dist_total_m": 38776.82,
+    "RMC": "127_726",
+    "fetchedAt": "2026-12-09T20:05:35.504Z"
   },
-  "lastUpdated": "2026-12-08T17:46:11.282Z"
+  "lastUpdated": "2026-12-09T20:05:35.504Z"
 }
