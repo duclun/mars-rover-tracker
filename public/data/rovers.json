@@ -8,7 +8,7 @@
     "elev_geoid": -1938.241699,
     "dist_total_m": 45279.654,
     "RMC": "94_0",
-    "fetchedAt": "2026-12-19T11:35:39.640Z"
+    "fetchedAt": "2026-12-20T11:43:47.920Z"
   },
   "curiosity": {
     "id": "curiosity",
@@ -19,7 +19,7 @@
     "elev_geoid": -3434.956,
     "dist_total_m": 38891,
     "RMC": "127_1632",
-    "fetchedAt": "2026-12-19T11:35:39.640Z"
+    "fetchedAt": "2026-12-20T11:43:47.920Z"
   },
-  "lastUpdated": "2026-12-19T11:35:39.640Z"
+  "lastUpdated": "2026-12-20T11:43:47.920Z"
 }
